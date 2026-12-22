@@ -1,0 +1,33 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; }
+
+/* Цэс дэлгэцийн дээд талд хэвээр байна */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+nav h2 { margin: 0; }
+nav a { color: inherit; text-decoration: none; margin-left: 20px; }
+
+/* Гүйлгэсний дараа нэмэгдэх class */
+nav.scrolled {
+  background: white;
+  color: #1d4ed8;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.blue { background: #1d4ed8; color: white; }

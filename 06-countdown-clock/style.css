@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #03ddfa;
+  color: white;
+  text-align: center;
+  padding-top: 80px;
+}
+.clock { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.box {
+  background: #173f5a;
+  width: 110px;
+  padding: 20px 10px;
+  border-radius: 12px;
+}
+.box span { font-size: 48px; font-weight: bold; color: #c6ff3d; }
+.box p { margin: 8px 0 0; }

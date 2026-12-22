@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #06050c;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+h1 { text-align: center; color: #276f79; }
+.question {
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  padding: 16px;
+}
+.btn {
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+/* Хариултыг эхлээд нууна */
+.answer {
+  display: none;
+  margin-top: 12px;
+  color: #000000;
+}
+/* "show" class нэмэгдвэл харуулна */
+.question.show .answer { display: block; }
